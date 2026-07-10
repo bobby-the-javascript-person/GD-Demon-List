@@ -40,3 +40,5 @@ st.header("#19 Acheron")
 st.subheader("verified by: Zoink", divider="violet")
 st.header("#20 Spectre")
 st.subheader("verified by: PersonHuman42", divider="rainbow")
+if st.button("click for link to channel"):
+    st.subheader("www.youtube.com/bobarodo")
